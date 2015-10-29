@@ -4,7 +4,7 @@
 # Team 
 * 曹钰
 * 肖晓星  784984116@qq.com
-* 颜启胜
+* 颜启胜  1023190188@qq.com
 * 张埕瑜
 
 # Short description of the app
