@@ -35,9 +35,9 @@ This app can let the children see the colorful things of all kinds, and in the c
   [SoftwareProcessReflection]
 
 # Communications
-*一般是现实口语交流，这样比较迅速和方便,有时会用qq或微信沟通。
+* 一般是现实口语交流，这样比较迅速和方便,有时会用qq或微信沟通。
  
 # Tools
-*实施工具：Android Studio、ps、Android系统手机
+* 实施工具：Android Studio、ps、Android系统手机
 
-*通信工具：微信、qq
+* 通信工具：微信、qq
