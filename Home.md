@@ -15,7 +15,7 @@ This app can let the children see the colorful things of all kinds, and in the c
  [ideaproposal](https://github.com/malun/diandiandian/wiki/ideaproposal)
 
 # Product Backlog
-  [Product Backlog]
+  
 
 #Content
     Link to the content (questionnaire, pictures, links etc…)
@@ -23,16 +23,16 @@ This app can let the children see the colorful things of all kinds, and in the c
     We need to have access to all the content in one click!
 
 # Scrums
-  [Scrums meeting]
+  [Scrums meeting](https://github.com/malun/diandiandian/wiki/Scrum-meeting)
 
 # Demo & Retrospectives
   [Demo]
 
 # Testing
-  [Testing]
+  [测试文档](https://github.com/malun/diandiandian/wiki/测试文档)
 
 # Process description
-  [SoftwareProcessReflection]
+  [SoftwareProcessReflection](https://github.com/malun/diandiandian/wiki/SoftwareProcessReflection)
 
 # Communications
 * 一般是现实口语交流，这样比较迅速和方便,有时会用qq或微信沟通。
