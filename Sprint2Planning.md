@@ -39,7 +39,7 @@ Time:8 hours (Research +Implementation)
 
 * T3
 
-Developer: 肖晓星、张埕瑜
+Developer: 张埕瑜
 
 Time:8 hours (Research + Implementation)
 
