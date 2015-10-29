@@ -27,7 +27,7 @@ T5 – 针对不同情况安装游戏音效
 
 * T1
 
-Developer: 曹钰
+Developer: 曹钰、肖晓星
 
 Time: 5 hours
 
