@@ -17,6 +17,7 @@ T2 –适合游戏机制的得分算法的设计与实现
 T3 – 设计游戏结束的得分框并实现
 
  * US2
+
 T4 –以计时模块算法的设计与实现
 
 T5 -随即程序模块算法的设计与实现
@@ -46,8 +47,12 @@ Developer:曹钰
 
 Time: 8 hours(Research + Implementation)
 
-* T5 Developer:颜启胜
+* T5 
+Developer:颜启胜
+
 Time: 8 hours(Research + Implementation)
 
-* T6 Developer:肖晓星
+* T6 
+Developer:肖晓星
+
 Time: 8 hours(Research + Implementation)
