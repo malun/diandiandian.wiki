@@ -24,32 +24,30 @@ T5 -随即程序模块算法的设计与实现
 T6-暂停程序模块算法的设计与实现
 
 # Assign the tasks to dev
-T1
+* T1
 
 Developer: 张埕瑜
 
 Time: 5 hours
 
-T2
+* T2
 
 Developer: 张埕瑜
 
 Time:8 hours (Research +Implementation)
 
-T3
+* T3
 Developer: 肖晓星、张埕瑜
 
 Time:8 hours (Research + Implementation)
 
-T4
+* T4
 Developer:曹钰
 
 Time: 8 hours(Research + Implementation)
 
-T5
-Developer:颜启胜
+* T5 Developer:颜启胜
 Time: 8 hours(Research + Implementation)
 
-T6
-Developer:肖晓星
+* T6 Developer:肖晓星
 Time: 8 hours(Research + Implementation)
