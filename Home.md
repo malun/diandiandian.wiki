@@ -12,7 +12,7 @@
 This app can let the children see the colorful things of all kinds, and in the course of the game according to the prompt in the specified time click on the screen to select the correct option can help children to exercise their ability to respond and color recognition ability.
 
 # Idea Proposal
- [Idea Proposal](https://github.com/malun/diandiandian.wiki.git)
+ [ideaproposal](https://github.com/malun/diandiandian/wiki/ideaproposal)
 
 # Product Backlog
   [Product Backlog]
