@@ -28,7 +28,7 @@ This app can let the children see the colorful things of all kinds, and in the c
   [Sprint2Planning](https://github.com/malun/diandiandian/wiki/Sprint2Planning)
   [Sprint3Planning](https://github.com/malun/diandiandian/wiki/Sprint3Planning)
 # Demo & Retrospectives
-  [Demo]
+  [Demo](https://github.com/malun/diandiandian/tree/master/demo)
 
 # Testing
   [测试文档](https://github.com/malun/diandiandian/wiki/测试文档)
