@@ -24,7 +24,9 @@ This app can let the children see the colorful things of all kinds, and in the c
 
 # Scrums
   [Scrums meeting](https://github.com/malun/diandiandian/wiki/Scrum-meeting)
-
+  [Sprint1Planning](https://github.com/malun/diandiandian/wiki/Sprint1Planning)
+  [Sprint2Planning](https://github.com/malun/diandiandian/wiki/Sprint2Planning)
+  [Sprint3Planning](https://github.com/malun/diandiandian/wiki/Sprint3Planning)
 # Demo & Retrospectives
   [Demo]
 
