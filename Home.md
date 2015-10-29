@@ -18,9 +18,11 @@ This app can let the children see the colorful things of all kinds, and in the c
   [Product Backlog]
 
 #Content
-   ## Link to the content (questionnaire, pictures, links etc…)
-   ## This may be in GitHub issues and labelled as Content
-   ## We need to have access to all the content in one click!
+    Link to the content (questionnaire, pictures, links etc…)
+
+    This may be in GitHub issues and labelled as Content
+
+    We need to have access to all the content in one click!
 
 # Scrums
   [Scrums meeting]
