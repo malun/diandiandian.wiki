@@ -2,7 +2,7 @@
 * 点点点
 
 # Team 
-* 曹钰                      Temer
+* 曹钰    caogewudi@126.com Temer
 * 肖晓星  784984116@qq.com  Product Owener
 * 颜启胜  1023190188@qq.com Temer
 * 张埕瑜  2725615556@qq.com Scrum Manger
