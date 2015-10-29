@@ -38,21 +38,25 @@ Developer: 张埕瑜
 Time:8 hours (Research +Implementation)
 
 * T3
+
 Developer: 肖晓星、张埕瑜
 
 Time:8 hours (Research + Implementation)
 
 * T4
+
 Developer:曹钰
 
 Time: 8 hours(Research + Implementation)
 
 * T5 
+
 Developer:颜启胜
 
 Time: 8 hours(Research + Implementation)
 
 * T6 
+
 Developer:肖晓星
 
 Time: 8 hours(Research + Implementation)
