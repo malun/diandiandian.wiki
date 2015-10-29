@@ -17,23 +17,25 @@ This app can let the children see the colorful things of all kinds, and in the c
 # Product Backlog
   [Product Backlog]
 
-# Architecture &Design
-
-# Content
+#Content
+   Link to the content (questionnaire, pictures, links etc…)
+   This may be in GitHub issues and labelled as Content
+   We need to have access to all the content in one click!
 
 # Scrums
+  [Scrums meeting]
 
 # Demo & Retrospectives
+  [Demo]
 
 # Testing
-* 测试工具：Android Studio 、Android系统手机
-* Android系统手机测试速度快，而且效果明显；Android Studio 运行速度慢且不便。
+  [Testing]
 
 # Process description
+  [SoftwareProcessReflection]
 
 # Communications
 *一般是现实口语交流，这样比较迅速和方便,有时会用qq或微信沟通。
-# Calendar
  
 # Tools
 *实施工具：Android Studio、ps、Android系统手机
