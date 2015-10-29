@@ -39,4 +39,3 @@ This app can let the children see the colorful things of all kinds, and in the c
 *实施工具：Android Studio、ps、Android系统手机
 
 *通信工具：微信、qq
-# NB:
