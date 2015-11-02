@@ -23,10 +23,11 @@ This app can let the children see the colorful things of all kinds, and in the c
     We need to have access to all the content in one click!
 
 # Scrums
-  [Scrums meeting](https://github.com/malun/diandiandian/wiki/Scrum-meeting)
-  [Sprint1Planning](https://github.com/malun/diandiandian/wiki/Sprint1Planning)
-  [Sprint2Planning](https://github.com/malun/diandiandian/wiki/Sprint2Planning)
-  [Sprint3Planning](https://github.com/malun/diandiandian/wiki/Sprint3Planning)
+  * [Scrums meeting](https://github.com/malun/diandiandian/wiki/Scrum-meeting)
+  * [Sprint1Planning](https://github.com/malun/diandiandian/wiki/Sprint1Planning)
+  * [Sprint2Planning](https://github.com/malun/diandiandian/wiki/Sprint2Planning)
+  * [Sprint3Planning](https://github.com/malun/diandiandian/wiki/Sprint3Planning)
+
 # Demo & Retrospectives
   [Demo](https://github.com/malun/diandiandian/tree/master/demo-新)
 
