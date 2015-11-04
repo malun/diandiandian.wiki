@@ -2,9 +2,9 @@
 * 点点乐
 
 # Team 
-* 曹钰    caogewudi@126.com Temer
+* 曹钰    caogewudi@126.com Teamer
 * 肖晓星  784984116@qq.com  Product Owener
-* 颜启胜  1023190188@qq.com Temer
+* 颜启胜  1023190188@qq.com Teamer
 * 张埕瑜  2725615556@qq.com Scrum Manger
 
 # Short description of the app  
