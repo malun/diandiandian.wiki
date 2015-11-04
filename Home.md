@@ -1,5 +1,5 @@
 # App name
-* 点点点
+* 点点乐
 
 # Team 
 * 曹钰    caogewudi@126.com Temer
