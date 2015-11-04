@@ -15,7 +15,7 @@ This app can let the children see the colorful things of all kinds, and in the c
  [ideaproposal](https://github.com/malun/diandiandian/wiki/ideaproposal)
 
 # Product Backlog
-  
+  [Product Backlog](https://github.com/malun/diandiandian/blob/master/Project%20Backlog.xls)
 
 #Content
     Link to the content (questionnaire, pictures, links etc…)
