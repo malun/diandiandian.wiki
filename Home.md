@@ -33,6 +33,7 @@ This app can let the children see the colorful things of all kinds, and in the c
 
 # Testing
   [测试文档](https://github.com/malun/diandiandian/wiki/测试文档)
+[需求验证](https://github.com/malun/diandiandian/wiki/Home/_edit)
 
 # Process description
   [SoftwareProcessReflection](https://github.com/malun/diandiandian/wiki/SoftwareProcessReflection)
